@@ -442,9 +442,9 @@ msgctxt "#30104"
 msgid "Apply texture filtering to enhance visual quality. Some filters may significantly impact performance."
 msgstr ""
 
-msgctxt "#30105"
-msgid "Anime4K (OpenGL only)"
-msgstr ""
+#~ msgctxt "#30105"
+#~ msgid "Anime4K (OpenGL only)"
+#~ msgstr ""
 
 msgctxt "#30106"
 msgid "Bicubic"
@@ -852,4 +852,8 @@ msgstr ""
 
 msgctxt "#30207"
 msgid "Adjust sensitivity of motion controls (gyroscope/accelerometer)."
+msgstr ""
+
+msgctxt "#30208"
+msgid "Anime4K"
 msgstr ""

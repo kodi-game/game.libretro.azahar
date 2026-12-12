@@ -8,7 +8,7 @@ Games must be decrypted.
 
 ### License
 
-GPLv3+
+GPL-3.0-or-later
 
 ### Icon
 
